@@ -1,6 +1,6 @@
 Name:       libfreeaptx
 Summary:    Free implementation of Audio Processing Technology codec (aptX)
-Version:    0.1.1
+Version:    0.2.2
 Release:    0
 Group:      Applications
 License:    LGPLv2
