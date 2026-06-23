@@ -31,7 +31,7 @@ Requires:   %{name} = %{version}-%{release}
 %{summary}.
 
 %prep
-%setup -q -n %{name}-%{version}
+%autosetup -n %{name}-%{version}/upstream
 
 # don't strip binaries
 sed -i '/^LDFLAGS = -s/d' Makefile
